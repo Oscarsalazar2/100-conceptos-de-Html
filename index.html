@@ -1,0 +1,1004 @@
+<!doctype html>
+<html lang="es">
+   <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>100 etiquetas HTML</title>
+      <link rel="stylesheet" href="demo.css" />
+   </head>
+   <body>
+      <header>
+         <h1>100 etiquetas HTML</h1>
+         <p>Oscar Gamaliel Salazar Sanchez</p>
+         <div class="small">
+            Tip: usa Ctrl+F y busca <b>&lt;tag&gt;</b> para capturar evidencia
+            rápido.
+         </div>
+      </header>
+      <div class="layout">
+         <aside class="sidebar">
+            <nav>
+               <b>Índice</b>
+               <ol>
+                  <li><a href="#t-html">&lt;html&gt;</a></li>
+                  <li><a href="#t-head">&lt;head&gt;</a></li>
+                  <li><a href="#t-title">&lt;title&gt;</a></li>
+                  <li><a href="#t-meta">&lt;meta&gt;</a></li>
+                  <li><a href="#t-link">&lt;link&gt;</a></li>
+                  <li><a href="#t-style">&lt;style&gt;</a></li>
+                  <li><a href="#t-script">&lt;script&gt;</a></li>
+                  <li><a href="#t-base">&lt;base&gt;</a></li>
+                  <li><a href="#t-body">&lt;body&gt;</a></li>
+                  <li><a href="#t-noscript">&lt;noscript&gt;</a></li>
+                  <li><a href="#t-header">&lt;header&gt;</a></li>
+                  <li><a href="#t-nav">&lt;nav&gt;</a></li>
+                  <li><a href="#t-main">&lt;main&gt;</a></li>
+                  <li><a href="#t-section">&lt;section&gt;</a></li>
+                  <li><a href="#t-article">&lt;article&gt;</a></li>
+                  <li><a href="#t-aside">&lt;aside&gt;</a></li>
+                  <li><a href="#t-footer">&lt;footer&gt;</a></li>
+                  <li><a href="#t-h1">&lt;h1&gt;</a></li>
+                  <li><a href="#t-h2">&lt;h2&gt;</a></li>
+                  <li><a href="#t-h3">&lt;h3&gt;</a></li>
+                  <li><a href="#t-h4">&lt;h4&gt;</a></li>
+                  <li><a href="#t-h5">&lt;h5&gt;</a></li>
+                  <li><a href="#t-h6">&lt;h6&gt;</a></li>
+                  <li><a href="#t-p">&lt;p&gt;</a></li>
+                  <li><a href="#t-br">&lt;br&gt;</a></li>
+                  <li><a href="#t-hr">&lt;hr&gt;</a></li>
+                  <li><a href="#t-pre">&lt;pre&gt;</a></li>
+                  <li><a href="#t-blockquote">&lt;blockquote&gt;</a></li>
+                  <li><a href="#t-q">&lt;q&gt;</a></li>
+                  <li><a href="#t-cite">&lt;cite&gt;</a></li>
+                  <li><a href="#t-abbr">&lt;abbr&gt;</a></li>
+                  <li><a href="#t-address">&lt;address&gt;</a></li>
+                  <li><a href="#t-time">&lt;time&gt;</a></li>
+                  <li><a href="#t-code">&lt;code&gt;</a></li>
+                  <li><a href="#t-kbd">&lt;kbd&gt;</a></li>
+                  <li><a href="#t-samp">&lt;samp&gt;</a></li>
+                  <li><a href="#t-var">&lt;var&gt;</a></li>
+                  <li><a href="#t-mark">&lt;mark&gt;</a></li>
+                  <li><a href="#t-small">&lt;small&gt;</a></li>
+                  <li><a href="#t-strong">&lt;strong&gt;</a></li>
+                  <li><a href="#t-em">&lt;em&gt;</a></li>
+                  <li><a href="#t-b">&lt;b&gt;</a></li>
+                  <li><a href="#t-i">&lt;i&gt;</a></li>
+                  <li><a href="#t-u">&lt;u&gt;</a></li>
+                  <li><a href="#t-s">&lt;s&gt;</a></li>
+                  <li><a href="#t-del">&lt;del&gt;</a></li>
+                  <li><a href="#t-ins">&lt;ins&gt;</a></li>
+                  <li><a href="#t-sub">&lt;sub&gt;</a></li>
+                  <li><a href="#t-sup">&lt;sup&gt;</a></li>
+                  <li><a href="#t-span">&lt;span&gt;</a></li>
+                  <li><a href="#t-div">&lt;div&gt;</a></li>
+                  <li><a href="#t-a">&lt;a&gt;</a></li>
+                  <li><a href="#t-img">&lt;img&gt;</a></li>
+                  <li><a href="#t-picture">&lt;picture&gt;</a></li>
+                  <li><a href="#t-source">&lt;source&gt;</a></li>
+                  <li><a href="#t-figure">&lt;figure&gt;</a></li>
+                  <li><a href="#t-figcaption">&lt;figcaption&gt;</a></li>
+                  <li><a href="#t-audio">&lt;audio&gt;</a></li>
+                  <li><a href="#t-video">&lt;video&gt;</a></li>
+                  <li><a href="#t-track">&lt;track&gt;</a></li>
+                  <li><a href="#t-canvas">&lt;canvas&gt;</a></li>
+                  <li><a href="#t-svg">&lt;svg&gt;</a></li>
+                  <li><a href="#t-ul">&lt;ul&gt;</a></li>
+                  <li><a href="#t-ol">&lt;ol&gt;</a></li>
+                  <li><a href="#t-li">&lt;li&gt;</a></li>
+                  <li><a href="#t-dl">&lt;dl&gt;</a></li>
+                  <li><a href="#t-dt">&lt;dt&gt;</a></li>
+                  <li><a href="#t-dd">&lt;dd&gt;</a></li>
+                  <li><a href="#t-table">&lt;table&gt;</a></li>
+                  <li><a href="#t-caption">&lt;caption&gt;</a></li>
+                  <li><a href="#t-thead">&lt;thead&gt;</a></li>
+                  <li><a href="#t-tbody">&lt;tbody&gt;</a></li>
+                  <li><a href="#t-tfoot">&lt;tfoot&gt;</a></li>
+                  <li><a href="#t-tr">&lt;tr&gt;</a></li>
+                  <li><a href="#t-th">&lt;th&gt;</a></li>
+                  <li><a href="#t-td">&lt;td&gt;</a></li>
+                  <li><a href="#t-colgroup">&lt;colgroup&gt;</a></li>
+                  <li><a href="#t-col">&lt;col&gt;</a></li>
+                  <li><a href="#t-form">&lt;form&gt;</a></li>
+                  <li><a href="#t-label">&lt;label&gt;</a></li>
+                  <li><a href="#t-input">&lt;input&gt;</a></li>
+                  <li><a href="#t-textarea">&lt;textarea&gt;</a></li>
+                  <li><a href="#t-button">&lt;button&gt;</a></li>
+                  <li><a href="#t-select">&lt;select&gt;</a></li>
+                  <li><a href="#t-option">&lt;option&gt;</a></li>
+                  <li><a href="#t-optgroup">&lt;optgroup&gt;</a></li>
+                  <li><a href="#t-datalist">&lt;datalist&gt;</a></li>
+                  <li><a href="#t-fieldset">&lt;fieldset&gt;</a></li>
+                  <li><a href="#t-legend">&lt;legend&gt;</a></li>
+                  <li><a href="#t-output">&lt;output&gt;</a></li>
+                  <li><a href="#t-progress">&lt;progress&gt;</a></li>
+                  <li><a href="#t-meter">&lt;meter&gt;</a></li>
+                  <li><a href="#t-details">&lt;details&gt;</a></li>
+                  <li><a href="#t-summary">&lt;summary&gt;</a></li>
+                  <li><a href="#t-dialog">&lt;dialog&gt;</a></li>
+                  <li><a href="#t-template">&lt;template&gt;</a></li>
+                  <li><a href="#t-iframe">&lt;iframe&gt;</a></li>
+                  <li><a href="#t-bdo">&lt;bdo&gt;</a></li>
+                  <li><a href="#t-wbr">&lt;wbr&gt;</a></li>
+                  <li><a href="#t-data">&lt;data&gt;</a></li>
+               </ol>
+            </nav>
+         </aside>
+         <main>
+            <section id="t-html">
+               <div class="tag">&lt;html&gt;</div>
+               <div class="small">Elemento raíz del documento HTML.</div>
+               <pre><code>&lt;!doctype html&gt;
+&lt;html lang=&#x27;es&#x27;&gt;
+  ...
+&lt;/html&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">
+                     Esta etiqueta envuelve todo el documento y define el idioma del
+                     contenido.
+                  </div>
+               </div>
+            </section>
+            <section id="t-head">
+               <div class="tag">&lt;head&gt;</div>
+               <div class="small">
+                  Contiene metadatos y enlaces a recursos (CSS, scripts, etc.).
+               </div>
+               <pre><code>&lt;head&gt;
+  &lt;meta charset=&#x27;utf-8&#x27;&gt;
+&lt;/head&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">
+                     Aquí normalmente van metadatos, hojas de estilo y scripts.
+                  </div>
+               </div>
+            </section>
+            <section id="t-title">
+               <div class="tag">&lt;title&gt;</div>
+               <div class="small">Título mostrado en la pestaña del navegador.</div>
+               <pre><code>&lt;title&gt;Mi página&lt;/title&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">Se visualiza en la pestaña del navegador.</div>
+               </div>
+            </section>
+            Esta etiqueta envuelve todo el documento y define el idioma del
+            contenido.
+            <div class="small">Metadatos (charset, viewport, SEO, etc.).</div>
+            <pre><code>&lt;meta name=&#x27;viewport&#x27; content=&#x27;width=device-width, initial-scale=1&#x27;&gt;</code></pre>
+            <div class="demo">
+               <div class="small">Configura datos del documento que no se ven directamente.</div>
+            </div>
+            </section>
+            <section id="t-link">
+               <div class="tag">&lt;link&gt;</div>
+               <div class="small">Vincula recursos externos (CSS, iconos).</div>
+               <pre><code>&lt;link rel=&#x27;stylesheet&#x27; href=&#x27;demo.css&#x27;&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">En este caso conecta el archivo CSS externo.</div>
+               </div>
+            </section>
+            <section id="t-style">
+               <div class="tag">&lt;style&gt;</div>
+               <div class="small">CSS embebido dentro del documento.</div>
+               <pre><code>&lt;style&gt;p{color:teal;}&lt;/style&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">Útil para pruebas rápidas sin crear otro archivo.</div>
+               </div>
+            </section>
+            <section id="t-script">
+               <div class="tag">&lt;script&gt;</div>
+               <div class="small">Inserta o referencia JavaScript.</div>
+               <pre><code>&lt;script&gt;console.log(&#x27;Hola&#x27;);&lt;/script&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">Puede ir en head o antes de cerrar body, según el caso.</div>
+               </div>
+            </section>
+            <section id="t-base">
+               <div class="tag">&lt;base&gt;</div>
+               <div class="small">Define la URL base para enlaces relativos.</div>
+               <pre><code>&lt;base href=&#x27;https://ejemplo.com/&#x27;&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">Hace que los enlaces relativos usen una ruta principal.</div>
+               </div>
+            </section>
+            <section id="t-body">
+               <div class="tag">&lt;body&gt;</div>
+               <div class="small">Contenido visible del documento.</div>
+               <pre><code>&lt;body&gt;
+  &lt;h1&gt;Hola&lt;/h1&gt;
+&lt;/body&gt;</code></pre>
+               <div class="demo">
+                  <div>
+                     <h1>Hola</h1>
+                  </div>
+               </div>
+            </section>
+            <section id="t-noscript">
+               <div class="tag">&lt;noscript&gt;</div>
+               <div class="small">
+                  Contenido alternativo si JS está deshabilitado.
+               </div>
+               <pre><code>&lt;noscript&gt;Activa JavaScript.&lt;/noscript&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">Solo aparece cuando JavaScript no está disponible.</div>
+               </div>
+            </section>
+            <section id="t-header">
+               <div class="tag">&lt;header&gt;</div>
+               <div class="small">Encabezado de página o sección.</div>
+               <pre><code>&lt;header&gt;Encabezado&lt;/header&gt;</code></pre>
+               <div class="demo">
+                  <header>Encabezado</header>
+               </div>
+            </section>
+            <section id="t-nav">
+               <div class="tag">&lt;nav&gt;</div>
+               <div class="small">Bloque de navegación.</div>
+               <pre><code>&lt;nav&gt;&lt;a href=&#x27;#&#x27;&gt;Inicio&lt;/a&gt;&lt;/nav&gt;</code></pre>
+               <div class="demo">
+                  <nav><a href="#">Inicio</a></nav>
+               </div>
+            </section>
+            <section id="t-main">
+               <div class="tag">&lt;main&gt;</div>
+               <div class="small">Contenido principal único de la página.</div>
+               <pre><code>&lt;main&gt;Contenido principal&lt;/main&gt;</code></pre>
+               <div class="demo">
+                  <main>Contenido principal</main>
+               </div>
+            </section>
+            <section id="t-section">
+               <div class="tag">&lt;section&gt;</div>
+               <div class="small">Sección temática del contenido.</div>
+               <pre><code>&lt;section&gt;&lt;h2&gt;Sección&lt;/h2&gt;&lt;/section&gt;</code></pre>
+               <div class="demo">
+                  <section>
+                     <h2>Sección</h2>
+                  </section>
+               </div>
+            </section>
+            <section id="t-article">
+               <div class="tag">&lt;article&gt;</div>
+               <div class="small">Contenido autónomo (post, noticia, card).</div>
+               <pre><code>&lt;article&gt;&lt;h2&gt;Post&lt;/h2&gt;&lt;/article&gt;</code></pre>
+               <div class="demo">
+                  <article>
+                     <h2>Post</h2>
+                  </article>
+               </div>
+            </section>
+            <section id="t-aside">
+               <div class="tag">&lt;aside&gt;</div>
+               <div class="small">Contenido secundario (sidebar, notas).</div>
+               <pre><code>&lt;aside&gt;Nota&lt;/aside&gt;</code></pre>
+               <div class="demo">
+                  <aside>Nota</aside>
+               </div>
+            </section>
+            <section id="t-footer">
+               <div class="tag">&lt;footer&gt;</div>
+               <div class="small">Pie de página o sección.</div>
+               <pre><code>&lt;footer&gt;Pie&lt;/footer&gt;</code></pre>
+               <div class="demo">
+                  <footer>Pie</footer>
+               </div>
+            </section>
+            <section id="t-h1">
+               <div class="tag">&lt;h1&gt;</div>
+               <div class="small">Encabezado de nivel 1.</div>
+               <pre><code>&lt;h1&gt;Título&lt;/h1&gt;</code></pre>
+               <div class="demo">
+                  <h1>Título</h1>
+               </div>
+            </section>
+            <section id="t-h2">
+               <div class="tag">&lt;h2&gt;</div>
+               <div class="small">Encabezado de nivel 2.</div>
+               <pre><code>&lt;h2&gt;Título&lt;/h2&gt;</code></pre>
+               <div class="demo">
+                  <h2>Título</h2>
+               </div>
+            </section>
+            <section id="t-h3">
+               <div class="tag">&lt;h3&gt;</div>
+               <div class="small">Encabezado de nivel 3.</div>
+               <pre><code>&lt;h3&gt;Título&lt;/h3&gt;</code></pre>
+               <div class="demo">
+                  <h3>Título</h3>
+               </div>
+            </section>
+            <section id="t-h4">
+               <div class="tag">&lt;h4&gt;</div>
+               <div class="small">Encabezado de nivel 4.</div>
+               <pre><code>&lt;h4&gt;Título&lt;/h4&gt;</code></pre>
+               <div class="demo">
+                  <h4>Título</h4>
+               </div>
+            </section>
+            <section id="t-h5">
+               <div class="tag">&lt;h5&gt;</div>
+               <div class="small">Encabezado de nivel 5.</div>
+               <pre><code>&lt;h5&gt;Título&lt;/h5&gt;</code></pre>
+               <div class="demo">
+                  <h5>Título</h5>
+               </div>
+            </section>
+            <section id="t-h6">
+               <div class="tag">&lt;h6&gt;</div>
+               <div class="small">Encabezado de nivel 6.</div>
+               <pre><code>&lt;h6&gt;Título&lt;/h6&gt;</code></pre>
+               <div class="demo">
+                  <h6>Título</h6>
+               </div>
+            </section>
+            <section id="t-p">
+               <div class="tag">&lt;p&gt;</div>
+               <div class="small">Párrafo.</div>
+               <pre><code>&lt;p&gt;Texto de párrafo.&lt;/p&gt;</code></pre>
+               <div class="demo">
+                  <p>Texto de párrafo.</p>
+               </div>
+            </section>
+            <section id="t-br">
+               <div class="tag">&lt;br&gt;</div>
+               <div class="small">Salto de línea.</div>
+               <pre><code>Línea 1&lt;br&gt;Línea 2</code></pre>
+               <div class="demo">Línea 1<br />Línea 2</div>
+            </section>
+            <section id="t-hr">
+               <div class="tag">&lt;hr&gt;</div>
+               <div class="small">Separador temático (línea horizontal).</div>
+               <pre><code>&lt;hr&gt;</code></pre>
+               <div class="demo">
+                  <hr />
+               </div>
+            </section>
+            <section id="t-pre">
+               <div class="tag">&lt;pre&gt;</div>
+               <div class="small">
+                  Texto preformateado (respeta espacios y saltos).
+               </div>
+               <pre><code>&lt;pre&gt;Texto
+  con espacios&lt;/pre&gt;</code></pre>
+               <div class="demo">
+                  <pre>
+Texto
+  con espacios</pre
+                     >
+               </div>
+            </section>
+            <section id="t-blockquote">
+               <div class="tag">&lt;blockquote&gt;</div>
+               <div class="small">Cita en bloque.</div>
+               <pre><code>&lt;blockquote&gt;Cita larga...&lt;/blockquote&gt;</code></pre>
+               <div class="demo">
+                  <blockquote>Cita larga...</blockquote>
+               </div>
+            </section>
+            <section id="t-q">
+               <div class="tag">&lt;q&gt;</div>
+               <div class="small">Cita corta en línea.</div>
+               <pre><code>&lt;q&gt;Cita corta&lt;/q&gt;</code></pre>
+               <div class="demo"><q>Cita corta</q></div>
+            </section>
+            <section id="t-cite">
+               <div class="tag">&lt;cite&gt;</div>
+               <div class="small">
+                  Referencia a una obra (título de libro, artículo).
+               </div>
+               <pre><code>&lt;cite&gt;El Quijote&lt;/cite&gt;</code></pre>
+               <div class="demo"><cite>El Quijote</cite></div>
+            </section>
+            <section id="t-abbr">
+               <div class="tag">&lt;abbr&gt;</div>
+               <div class="small">
+                  Abreviatura con significado (tooltip con title).
+               </div>
+               <pre><code>&lt;abbr title=&#x27;HyperText Markup Language&#x27;&gt;HTML&lt;/abbr&gt;</code></pre>
+               <div class="demo">
+                  <abbr title="HyperText Markup Language">HTML</abbr>
+               </div>
+            </section>
+            <section id="t-address">
+               <div class="tag">&lt;address&gt;</div>
+               <div class="small">Información de contacto.</div>
+               <pre><code>&lt;address&gt;Matamoros, Tamps.&lt;/address&gt;</code></pre>
+               <div class="demo">
+                  <address>Matamoros, Tamps.</address>
+               </div>
+            </section>
+            <section id="t-time">
+               <div class="tag">&lt;time&gt;</div>
+               <div class="small">Representa fecha u hora (con datetime).</div>
+               <pre><code>&lt;time datetime=&#x27;2026-03-06&#x27;&gt;6 de marzo 2026&lt;/time&gt;</code></pre>
+               <div class="demo">
+                  <time datetime="2026-03-06">6 de marzo 2026</time>
+               </div>
+            </section>
+            <section id="t-code">
+               <div class="tag">&lt;code&gt;</div>
+               <div class="small">Fragmento de código en línea.</div>
+               <pre><code>&lt;code&gt;npm run dev&lt;/code&gt;</code></pre>
+               <div class="demo"><code>npm run dev</code></div>
+            </section>
+            <section id="t-kbd">
+               <div class="tag">&lt;kbd&gt;</div>
+               <div class="small">Entrada de teclado (teclas).</div>
+               <pre><code>&lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;S&lt;/kbd&gt;</code></pre>
+               <div class="demo"><kbd>Ctrl</kbd> + <kbd>S</kbd></div>
+            </section>
+            <section id="t-samp">
+               <div class="tag">&lt;samp&gt;</div>
+               <div class="small">Salida de un programa.</div>
+               <pre><code>&lt;samp&gt;OK&lt;/samp&gt;</code></pre>
+               <div class="demo"><samp>OK</samp></div>
+            </section>
+            <section id="t-var">
+               <div class="tag">&lt;var&gt;</div>
+               <div class="small">Variable matemática o de programación.</div>
+               <pre><code>&lt;var&gt;x&lt;/var&gt; = 10</code></pre>
+               <div class="demo"><var>x</var> = 10</div>
+            </section>
+            <section id="t-mark">
+               <div class="tag">&lt;mark&gt;</div>
+               <div class="small">Resaltado de texto.</div>
+               <pre><code>Texto &lt;mark&gt;resaltado&lt;/mark&gt;</code></pre>
+               <div class="demo">Texto <mark>resaltado</mark></div>
+            </section>
+            <section id="t-small">
+               <div class="tag">&lt;small&gt;</div>
+               <div class="small">Texto de menor importancia.</div>
+               <pre><code>&lt;small&gt;Nota secundaria&lt;/small&gt;</code></pre>
+               <div class="demo"><small>Nota secundaria</small></div>
+            </section>
+            <section id="t-strong">
+               <div class="tag">&lt;strong&gt;</div>
+               <div class="small">Énfasis fuerte (importancia).</div>
+               <pre><code>&lt;strong&gt;Importante&lt;/strong&gt;</code></pre>
+               <div class="demo"><strong>Importante</strong></div>
+            </section>
+            <section id="t-em">
+               <div class="tag">&lt;em&gt;</div>
+               <div class="small">Énfasis (entonación).</div>
+               <pre><code>&lt;em&gt;Énfasis&lt;/em&gt;</code></pre>
+               <div class="demo"><em>Énfasis</em></div>
+            </section>
+            <section id="t-b">
+               <div class="tag">&lt;b&gt;</div>
+               <div class="small">Texto destacado sin énfasis semántico.</div>
+               <pre><code>&lt;b&gt;Negrita&lt;/b&gt;</code></pre>
+               <div class="demo"><b>Negrita</b></div>
+            </section>
+            <section id="t-i">
+               <div class="tag">&lt;i&gt;</div>
+               <div class="small">
+                  Texto en estilo alterno (terminología, idioma).
+               </div>
+               <pre><code>&lt;i&gt;Latín&lt;/i&gt;</code></pre>
+               <div class="demo"><i>Latín</i></div>
+            </section>
+            <section id="t-u">
+               <div class="tag">&lt;u&gt;</div>
+               <div class="small">Subrayado (uso semántico cuidadoso).</div>
+               <pre><code>&lt;u&gt;Subrayado&lt;/u&gt;</code></pre>
+               <div class="demo"><u>Subrayado</u></div>
+            </section>
+            <section id="t-s">
+               <div class="tag">&lt;s&gt;</div>
+               <div class="small">Texto tachado (ya no válido/relevante).</div>
+               <pre><code>&lt;s&gt;Agotado&lt;/s&gt;</code></pre>
+               <div class="demo"><s>Agotado</s></div>
+            </section>
+            <section id="t-del">
+               <div class="tag">&lt;del&gt;</div>
+               <div class="small">Contenido eliminado (con posible datetime).</div>
+               <pre><code>&lt;del&gt;Texto viejo&lt;/del&gt;</code></pre>
+               <div class="demo"><del>Texto viejo</del></div>
+            </section>
+            <section id="t-ins">
+               <div class="tag">&lt;ins&gt;</div>
+               <div class="small">Contenido insertado.</div>
+               <pre><code>&lt;ins&gt;Texto nuevo&lt;/ins&gt;</code></pre>
+               <div class="demo"><ins>Texto nuevo</ins></div>
+            </section>
+            <section id="t-sub">
+               <div class="tag">&lt;sub&gt;</div>
+               <div class="small">Subíndice.</div>
+               <pre><code>H&lt;sub&gt;2&lt;/sub&gt;O</code></pre>
+               <div class="demo">H<sub>2</sub>O</div>
+            </section>
+            <section id="t-sup">
+               <div class="tag">&lt;sup&gt;</div>
+               <div class="small">Superíndice.</div>
+               <pre><code>x&lt;sup&gt;2&lt;/sup&gt;</code></pre>
+               <div class="demo">x<sup>2</sup></div>
+            </section>
+            <section id="t-span">
+               <div class="tag">&lt;span&gt;</div>
+               <div class="small">Contenedor en línea genérico.</div>
+               <pre><code>&lt;span class=&#x27;badge&#x27;&gt;Nuevo&lt;/span&gt;</code></pre>
+               <div class="demo"><span class="badge">Nuevo</span></div>
+            </section>
+            <section id="t-div">
+               <div class="tag">&lt;div&gt;</div>
+               <div class="small">Contenedor en bloque genérico.</div>
+               <pre><code>&lt;div class=&#x27;card&#x27;&gt;Contenido&lt;/div&gt;</code></pre>
+               <div class="demo">
+                  <div class="card">Contenido</div>
+               </div>
+            </section>
+            <section id="t-a">
+               <div class="tag">&lt;a&gt;</div>
+               <div class="small">Enlace/hipervínculo.</div>
+               <pre><code>&lt;a href=&#x27;https://example.com&#x27;&gt;Ir&lt;/a&gt;</code></pre>
+               <div class="demo"><a href="https://example.com">Ir</a></div>
+            </section>
+            <section id="t-img">
+               <div class="tag">&lt;img&gt;</div>
+               <div class="small">Imagen.</div>
+               <pre><code>&lt;img src=&#x27;https://via.placeholder.com/120&#x27; alt=&#x27;demo&#x27;&gt;</code></pre>
+               <div class="demo">
+                  <img src="https://via.placeholder.com/120" alt="demo" />
+               </div>
+            </section>
+            <section id="t-picture">
+               <div class="tag">&lt;picture&gt;</div>
+               <div class="small">
+                  Contenedor para imágenes responsivas (sources).
+               </div>
+               <pre><code>&lt;picture&gt;
+  &lt;img src=&#x27;foto.jpg&#x27; alt=&#x27;foto&#x27;&gt;
+&lt;/picture&gt;</code></pre>
+               <div class="demo">
+                  <picture>
+                     <img src="foto.jpg" alt="foto" />
+                  </picture>
+               </div>
+            </section>
+            <section id="t-source">
+               <div class="tag">&lt;source&gt;</div>
+               <div class="small">
+                  Fuente alternativa para media (picture/audio/video).
+               </div>
+               <pre><code>&lt;source srcset=&#x27;foto.webp&#x27; type=&#x27;image/webp&#x27;&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">
+                     Se usa dentro de un contenedor (ver código). Para evidencia,
+                     muestra el snippet.
+                  </div>
+               </div>
+            </section>
+            <section id="t-figure">
+               <div class="tag">&lt;figure&gt;</div>
+               <div class="small">
+                  Figura con contenido embebido (imagen/diagrama).
+               </div>
+               <pre><code>&lt;figure&gt;
+  &lt;img src=&#x27;foto.jpg&#x27; alt=&#x27;&#x27;&gt;
+  &lt;figcaption&gt;Leyenda&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+               <div class="demo">
+                  <figure>
+                     <img src="foto.jpg" alt="" />
+                     <figcaption>Leyenda</figcaption>
+                  </figure>
+               </div>
+            </section>
+            <section id="t-figcaption">
+               <div class="tag">&lt;figcaption&gt;</div>
+               <div class="small">Leyenda de una figura.</div>
+               <pre><code>&lt;figcaption&gt;Leyenda&lt;/figcaption&gt;</code></pre>
+               <div class="demo">
+                  <figcaption>Leyenda</figcaption>
+               </div>
+            </section>
+            <section id="t-audio">
+               <div class="tag">&lt;audio&gt;</div>
+               <div class="small">Reproductor de audio.</div>
+               <pre><code>&lt;audio controls src=&#x27;audio.mp3&#x27;&gt;&lt;/audio&gt;</code></pre>
+               <div class="demo">
+                  <audio controls src="audio.mp3"></audio>
+               </div>
+            </section>
+            <section id="t-video">
+               <div class="tag">&lt;video&gt;</div>
+               <div class="small">Reproductor de video.</div>
+               <pre><code>&lt;video controls width=&#x27;240&#x27; src=&#x27;video.mp4&#x27;&gt;&lt;/video&gt;</code></pre>
+               <div class="demo">
+                  <video controls width="240" src="video.mp4"></video>
+               </div>
+            </section>
+            <section id="t-track">
+               <div class="tag">&lt;track&gt;</div>
+               <div class="small">
+                  Pistas de subtítulos/captions para video/audio.
+               </div>
+               <pre><code>&lt;track kind=&#x27;subtitles&#x27; src=&#x27;subs.vtt&#x27; srclang=&#x27;es&#x27;&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">
+                     Se usa dentro de un contenedor (ver código). Para evidencia,
+                     muestra el snippet.
+                  </div>
+               </div>
+            </section>
+            <section id="t-canvas">
+               <div class="tag">&lt;canvas&gt;</div>
+               <div class="small">Lienzo para gráficos vía JS.</div>
+               <pre><code>&lt;canvas id=&#x27;c&#x27; width=&#x27;200&#x27; height=&#x27;80&#x27;&gt;&lt;/canvas&gt;</code></pre>
+               <div class="demo">
+                  <canvas id="c" width="200" height="80"></canvas>
+               </div>
+            </section>
+            <section id="t-svg">
+               <div class="tag">&lt;svg&gt;</div>
+               <div class="small">Gráficos vectoriales escalables.</div>
+               <pre><code>&lt;svg width=&#x27;80&#x27; height=&#x27;40&#x27;&gt;&lt;circle cx=&#x27;20&#x27; cy=&#x27;20&#x27; r=&#x27;12&#x27;/&gt;&lt;/svg&gt;</code></pre>
+               <div class="demo">
+                  <svg width="80" height="40">
+                     <circle cx="20" cy="20" r="12" />
+                  </svg>
+               </div>
+            </section>
+            <section id="t-ul">
+               <div class="tag">&lt;ul&gt;</div>
+               <div class="small">Lista no ordenada.</div>
+               <pre><code>&lt;ul&gt;&lt;li&gt;Uno&lt;/li&gt;&lt;li&gt;Dos&lt;/li&gt;&lt;/ul&gt;</code></pre>
+               <div class="demo">
+                  <ul>
+                     <li>Uno</li>
+                     <li>Dos</li>
+                  </ul>
+               </div>
+            </section>
+            <section id="t-ol">
+               <div class="tag">&lt;ol&gt;</div>
+               <div class="small">Lista ordenada.</div>
+               <pre><code>&lt;ol&gt;&lt;li&gt;Primero&lt;/li&gt;&lt;li&gt;Segundo&lt;/li&gt;&lt;/ol&gt;</code></pre>
+               <div class="demo">
+                  <ol>
+                     <li>Primero</li>
+                     <li>Segundo</li>
+                  </ol>
+               </div>
+            </section>
+            <section id="t-li">
+               <div class="tag">&lt;li&gt;</div>
+               <div class="small">Elemento de lista.</div>
+               <pre><code>&lt;li&gt;Elemento&lt;/li&gt;</code></pre>
+               <div class="demo">
+                  <li>Elemento</li>
+               </div>
+            </section>
+            <section id="t-dl">
+               <div class="tag">&lt;dl&gt;</div>
+               <div class="small">Lista de definiciones.</div>
+               <pre><code>&lt;dl&gt;&lt;dt&gt;Término&lt;/dt&gt;&lt;dd&gt;Definición&lt;/dd&gt;&lt;/dl&gt;</code></pre>
+               <div class="demo">
+                  <dl>
+                     <dt>Término</dt>
+                     <dd>Definición</dd>
+                  </dl>
+               </div>
+            </section>
+            <section id="t-dt">
+               <div class="tag">&lt;dt&gt;</div>
+               <div class="small">Término en lista de definiciones.</div>
+               <pre><code>&lt;dt&gt;HTML&lt;/dt&gt;</code></pre>
+               <div class="demo">
+                  <dt>HTML</dt>
+               </div>
+            </section>
+            <section id="t-dd">
+               <div class="tag">&lt;dd&gt;</div>
+               <div class="small">Descripción del término.</div>
+               <pre><code>&lt;dd&gt;Lenguaje de marcado&lt;/dd&gt;</code></pre>
+               <div class="demo">
+                  <dd>Lenguaje de marcado</dd>
+               </div>
+            </section>
+            <section id="t-table">
+               <div class="tag">&lt;table&gt;</div>
+               <div class="small">Tabla.</div>
+               <pre><code>&lt;table&gt;&lt;tr&gt;&lt;th&gt;A&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre>
+               <div class="demo">
+                  <table>
+                     <tr>
+                        <th>A</th>
+                     </tr>
+                     <tr>
+                        <td>1</td>
+                     </tr>
+                  </table>
+               </div>
+            </section>
+            <section id="t-caption">
+               <div class="tag">&lt;caption&gt;</div>
+               <div class="small">Título/leyenda de tabla.</div>
+               <pre><code>&lt;caption&gt;Tabla 1&lt;/caption&gt;</code></pre>
+               <div class="demo">
+                  <caption>
+                     Tabla 1
+                  </caption>
+               </div>
+            </section>
+            <section id="t-thead">
+               <div class="tag">&lt;thead&gt;</div>
+               <div class="small">Encabezado de tabla.</div>
+               <pre><code>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Col&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</code></pre>
+               <div class="demo">
+                  <thead>
+                     <tr>
+                        <th>Col</th>
+                     </tr>
+                  </thead>
+               </div>
+            </section>
+            <section id="t-tbody">
+               <div class="tag">&lt;tbody&gt;</div>
+               <div class="small">Cuerpo de tabla.</div>
+               <pre><code>&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Dato&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;</code></pre>
+               <div class="demo">
+                  <tbody>
+                     <tr>
+                        <td>Dato</td>
+                     </tr>
+                  </tbody>
+               </div>
+            </section>
+            <section id="t-tfoot">
+               <div class="tag">&lt;tfoot&gt;</div>
+               <div class="small">Pie de tabla.</div>
+               <pre><code>&lt;tfoot&gt;&lt;tr&gt;&lt;td&gt;Total&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;</code></pre>
+               <div class="demo">
+                  <tfoot>
+                     <tr>
+                        <td>Total</td>
+                     </tr>
+                  </tfoot>
+               </div>
+            </section>
+            <section id="t-tr">
+               <div class="tag">&lt;tr&gt;</div>
+               <div class="small">Fila.</div>
+               <pre><code>&lt;tr&gt;&lt;td&gt;Celda&lt;/td&gt;&lt;/tr&gt;</code></pre>
+               <div class="demo">
+                  <tr>
+                     <td>Celda</td>
+                  </tr>
+               </div>
+            </section>
+            <section id="t-th">
+               <div class="tag">&lt;th&gt;</div>
+               <div class="small">Celda de encabezado.</div>
+               <pre><code>&lt;th&gt;Encabezado&lt;/th&gt;</code></pre>
+               <div class="demo">
+                  <th>Encabezado</th>
+               </div>
+            </section>
+            <section id="t-td">
+               <div class="tag">&lt;td&gt;</div>
+               <div class="small">Celda de datos.</div>
+               <pre><code>&lt;td&gt;Dato&lt;/td&gt;</code></pre>
+               <div class="demo">
+                  <td>Dato</td>
+               </div>
+            </section>
+            <section id="t-colgroup">
+               <div class="tag">&lt;colgroup&gt;</div>
+               <div class="small">Grupo de columnas.</div>
+               <pre><code>&lt;colgroup&gt;&lt;col span=&#x27;2&#x27;&gt;&lt;/colgroup&gt;</code></pre>
+               <div class="demo">
+                  <colgroup>
+                     <col span="2" />
+                  </colgroup>
+               </div>
+            </section>
+            <section id="t-col">
+               <div class="tag">&lt;col&gt;</div>
+               <div class="small">Define propiedades de una columna.</div>
+               <pre><code>&lt;col span=&#x27;1&#x27;&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">
+                     Se usa dentro de un contenedor (ver código). Para evidencia,
+                     muestra el snippet.
+                  </div>
+               </div>
+            </section>
+            <section id="t-form">
+               <div class="tag">&lt;form&gt;</div>
+               <div class="small">Formulario.</div>
+               <pre><code>&lt;form&gt;&lt;input name=&#x27;q&#x27;&gt;&lt;/form&gt;</code></pre>
+               <div class="demo">
+                  <form><input name="q" /></form>
+               </div>
+            </section>
+            <section id="t-label">
+               <div class="tag">&lt;label&gt;</div>
+               <div class="small">Etiqueta asociada a un control.</div>
+               <pre><code>&lt;label for=&#x27;email&#x27;&gt;Email&lt;/label&gt;</code></pre>
+               <div class="demo"><label for="email">Email</label></div>
+            </section>
+            <section id="t-input">
+               <div class="tag">&lt;input&gt;</div>
+               <div class="small">Control de entrada (text, email, etc.).</div>
+               <pre><code>&lt;input type=&#x27;email&#x27; id=&#x27;email&#x27; placeholder=&#x27;tu@correo.com&#x27;&gt;</code></pre>
+               <div class="demo">
+                  <input type="email" id="email" placeholder="tu@correo.com" />
+               </div>
+            </section>
+            <section id="t-textarea">
+               <div class="tag">&lt;textarea&gt;</div>
+               <div class="small">Área de texto multilínea.</div>
+               <pre><code>&lt;textarea rows=&#x27;3&#x27;&gt;&lt;/textarea&gt;</code></pre>
+               <div class="demo"><textarea rows="3"></textarea></div>
+            </section>
+            <section id="t-button">
+               <div class="tag">&lt;button&gt;</div>
+               <div class="small">Botón.</div>
+               <pre><code>&lt;button type=&#x27;button&#x27;&gt;Enviar&lt;/button&gt;</code></pre>
+               <div class="demo"><button type="button">Enviar</button></div>
+            </section>
+            <section id="t-select">
+               <div class="tag">&lt;select&gt;</div>
+               <div class="small">Lista desplegable.</div>
+               <pre><code>&lt;select&gt;&lt;option&gt;Uno&lt;/option&gt;&lt;/select&gt;</code></pre>
+               <div class="demo">
+                  <select>
+                     <option>Uno</option>
+                  </select>
+               </div>
+            </section>
+            <section id="t-option">
+               <div class="tag">&lt;option&gt;</div>
+               <div class="small">Opción de un select.</div>
+               <pre><code>&lt;option value=&#x27;1&#x27;&gt;Uno&lt;/option&gt;</code></pre>
+               <div class="demo">
+                  <option value="1">Uno</option>
+               </div>
+            </section>
+            <section id="t-optgroup">
+               <div class="tag">&lt;optgroup&gt;</div>
+               <div class="small">Agrupa opciones dentro de select.</div>
+               <pre><code>&lt;optgroup label=&#x27;Grupo&#x27;&gt;&lt;option&gt;A&lt;/option&gt;&lt;/optgroup&gt;</code></pre>
+               <div class="demo">
+                  <optgroup label="Grupo">
+                     <option>A</option>
+                  </optgroup>
+               </div>
+            </section>
+            <section id="t-datalist">
+               <div class="tag">&lt;datalist&gt;</div>
+               <div class="small">Lista de sugerencias para input.</div>
+               <pre><code>&lt;datalist id=&#x27;s&#x27;&gt;&lt;option value=&#x27;Matamoros&#x27;&gt;&lt;/option&gt;&lt;/datalist&gt;</code></pre>
+               <div class="demo">
+                  <datalist id="s">
+                     <option value="Matamoros"></option>
+                  </datalist>
+               </div>
+            </section>
+            <section id="t-fieldset">
+               <div class="tag">&lt;fieldset&gt;</div>
+               <div class="small">Agrupa controles de un formulario.</div>
+               <pre><code>&lt;fieldset&gt;&lt;legend&gt;Datos&lt;/legend&gt;...&lt;/fieldset&gt;</code></pre>
+               <div class="demo">
+                  <fieldset>
+                     <legend>Datos</legend>
+                     ...
+                  </fieldset>
+               </div>
+            </section>
+            <section id="t-legend">
+               <div class="tag">&lt;legend&gt;</div>
+               <div class="small">Título del fieldset.</div>
+               <pre><code>&lt;legend&gt;Datos&lt;/legend&gt;</code></pre>
+               <div class="demo">
+                  <legend>Datos</legend>
+               </div>
+            </section>
+            <section id="t-output">
+               <div class="tag">&lt;output&gt;</div>
+               <div class="small">Salida calculada de un formulario.</div>
+               <pre><code>&lt;output&gt;Resultado&lt;/output&gt;</code></pre>
+               <div class="demo"><output>Resultado</output></div>
+            </section>
+            <section id="t-progress">
+               <div class="tag">&lt;progress&gt;</div>
+               <div class="small">Barra de progreso.</div>
+               <pre><code>&lt;progress value=&#x27;40&#x27; max=&#x27;100&#x27;&gt;&lt;/progress&gt;</code></pre>
+               <div class="demo"><progress value="40" max="100"></progress></div>
+            </section>
+            <section id="t-meter">
+               <div class="tag">&lt;meter&gt;</div>
+               <div class="small">Medidor (valor dentro de un rango).</div>
+               <pre><code>&lt;meter value=&#x27;0.7&#x27;&gt;70%&lt;/meter&gt;</code></pre>
+               <div class="demo"><meter value="0.7">70%</meter></div>
+            </section>
+            <section id="t-details">
+               <div class="tag">&lt;details&gt;</div>
+               <div class="small">Contenedor desplegable (acordeón básico).</div>
+               <pre><code>&lt;details&gt;&lt;summary&gt;Ver más&lt;/summary&gt;Texto&lt;/details&gt;</code></pre>
+               <div class="demo">
+                  <details>
+                     <summary>Ver más</summary>
+                     Texto
+                  </details>
+               </div>
+            </section>
+            <section id="t-summary">
+               <div class="tag">&lt;summary&gt;</div>
+               <div class="small">Título visible de details.</div>
+               <pre><code>&lt;summary&gt;Ver más&lt;/summary&gt;</code></pre>
+               <div class="demo">
+                  <summary>Ver más</summary>
+               </div>
+            </section>
+            <section id="t-dialog">
+               <div class="tag">&lt;dialog&gt;</div>
+               <div class="small">Cuadro de diálogo modal/no modal.</div>
+               <pre><code>&lt;dialog open&gt;Hola&lt;/dialog&gt;</code></pre>
+               <div class="demo">
+                  <dialog open>Hola</dialog>
+               </div>
+            </section>
+            <section id="t-template">
+               <div class="tag">&lt;template&gt;</div>
+               <div class="small">
+                  Plantilla HTML no renderizada hasta ser clonada.
+               </div>
+               <pre><code>&lt;template id=&#x27;tpl&#x27;&gt;&lt;p&gt;Plantilla&lt;/p&gt;&lt;/template&gt;</code></pre>
+               <div class="demo">
+                  <div class="small">
+                     No se renderiza directamente. Evidencia: muestra el snippet.
+                  </div>
+               </div>
+            </section>
+            <section id="t-iframe">
+               <div class="tag">&lt;iframe&gt;</div>
+               <div class="small">Incrusta otra página/documento.</div>
+               <pre><code>&lt;iframe src=&#x27;https://example.com&#x27; title=&#x27;demo&#x27;&gt;&lt;/iframe&gt;</code></pre>
+               <div class="demo">
+                  <iframe src="https://example.com" title="demo"></iframe>
+               </div>
+            </section>
+            <section id="t-bdo">
+               <div class="tag">&lt;bdo&gt;</div>
+               <div class="small">Sobrescribe dirección del texto.</div>
+               <pre><code>&lt;bdo dir=&#x27;rtl&#x27;&gt;Hola&lt;/bdo&gt;</code></pre>
+               <div class="demo"><bdo dir="rtl">Hola</bdo></div>
+            </section>
+            <section id="t-wbr">
+               <div class="tag">&lt;wbr&gt;</div>
+               <div class="small">Punto de posible salto de línea.</div>
+               <pre><code>supercalifragilisticexpiali&lt;wbr&gt;docious</code></pre>
+               <div class="demo">supercalifragilisticexpiali<wbr />docious</div>
+            </section>
+            <section id="t-data">
+               <div class="tag">&lt;data&gt;</div>
+               <div class="small">
+                  Vincula contenido con un valor legible por máquina.
+               </div>
+               <pre><code>&lt;data value=&#x27;123&#x27;&gt;Producto&lt;/data&gt;</code></pre>
+               <div class="demo">
+                  <data value="123">Producto</data>
+               </div>
+            </section>
+         </main>
+      </div>
+      <script>
+         (() => {
+           const updateHeaderHeight = () => {
+             const header = document.querySelector("header");
+             if (!header) return;
+             const headerHeight = Math.ceil(header.getBoundingClientRect().height);
+             document.documentElement.style.setProperty(
+               "--header-height",
+               `${headerHeight}px`,
+             );
+           };
+         
+           updateHeaderHeight();
+           window.addEventListener("load", updateHeaderHeight);
+           window.addEventListener("resize", updateHeaderHeight);
+         })();
+      </script>
+   </body>
+</html>
